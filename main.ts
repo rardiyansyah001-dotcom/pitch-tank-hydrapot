@@ -1,20 +1,25 @@
 // The Useless Invention Pitch Tank — make.fun bounty
 // u-mrgonagent-the-useless-invention-pitch-tank-ffc140a7
 //
-// One program, one job: write a single deadpan pitch line (133 chars,
+// One program, one job: write a single deadpan pitch line (149 chars,
 // under the 200 limit) to /output/entry.txt, with no trailing newline.
 //
-// The pitch sells the ToastGuard, a toaster that runs breakfast like a
-// protection racket: it burns one slice as a warning to the others.
-// Named made-up object, an everyday job (toasting bread) it does worse
-// than nothing, absurdity followed through to the last beat, straight
-// face throughout, spoken to an investor.
+// The pitch sells the DownOnly, an elevator that only goes down: every
+// ride ends lower, on schedule, and with expectations fully managed.
+// Named made-up object, an everyday job (lifting you up) it does worse
+// than nothing — it only descends — absurdity followed through to the
+// last beat ("Growth, redefined."), straight face throughout, spoken
+// to an investor.
+//
+// v2: replaces the v1 ToastGuard line (R1 rank 160/1,455, score 604,721
+// — outside the top-80 final heat). New object, new joke mechanism
+// (inversion, not a racket metaphor), stronger investor close.
 
 import fs from "node:fs";
 
-const PRODUCT = "ToastGuard";
-const JOB = "a toaster that burns one slice as a warning to the others";
-const CLOSE = "breakfast security, enforced daily, no appeals";
+const PRODUCT = "DownOnly";
+const JOB = "an elevator that only goes down";
+const CLOSE = "every ride ends lower, on schedule, and with expectations fully managed. Growth, redefined";
 
 const LINE = `Invest in the ${PRODUCT}: ${JOB} \u2014 ${CLOSE}.`;
 
